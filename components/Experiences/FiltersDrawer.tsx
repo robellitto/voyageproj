@@ -10,25 +10,23 @@ import handleFilter from "@/handlers/handleFilter";
 
 
 export default function FiltersDrawer({className}:{className?:string}){
-    const {selected,setSelected,price,setPrice,language,setLanguage,setFilteredResult,destinations} = useSearchContext()
+    const {selected,price,setFilteredResult,destinations} = useSearchContext()
     const [open,setOpen] = useState<boolean>(false)
     const filterDrawerRef = React.useRef<HTMLDivElement>(null);
     const triggerRef = React.useRef<HTMLButtonElement>(null);
 
     
-    
-
 
     useOutsideClick(filterDrawerRef, ()=>setOpen(false),triggerRef)
     
     return (
-        <Drawer showSwipeHandle open={open} onOpenChange={setOpen}>
+        <Drawer  swipeDirection="left" open={open} onOpenChange={setOpen}>
             <DrawerTrigger render={
                 <button className={`flex gap-1 ${className}`} ref={triggerRef}>
                     <Menu />
                 </button>
             }/>
-            <DrawerContent ref={filterDrawerRef} className={"h-[70dvh] p-2"}>
+            <DrawerContent ref={filterDrawerRef} className={"w-[85dvw] p-2 mt-(--nav-h)"}>
                 <DrawerHeader className="flex flex-row justify-between items-center mb-3">
                     <DrawerTitle className={"flex gap-3 items-center font-bold"}>
                         <SlidersHorizontal />

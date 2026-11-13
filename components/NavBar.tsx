@@ -38,13 +38,15 @@ const navLinks = [
 ];
 
 export default function Navbar() {
-  const pathName = usePathname()
+  const pathName = usePathname() as string
   const {SpecificFilter} = useSpecificFilter()
+  
   
 
 
 
   return (
+    !pathName.includes("hotello") ?
     <header className={`sticky top-0 z-1000 w-full bg-white shadow-sm backdrop-blur-5xs`}>
 
       <nav className="mx-auto flex h-(--nav-h) max-w-350 items-center justify-between px-5 lg:px-8">
@@ -79,16 +81,18 @@ export default function Navbar() {
           {/* ==================== DESKTOP NAV ==================== */}
           <div className="hidden items-center gap-9 lg:flex">
             {navLinks.map((link, index) => {
-              const isActive = pathName === link.href;
-
+              const isActive = link.href === "/" ? pathName=="/" : pathName.includes(link.href);
+              console.log(link.href)
+              console.log(pathName.includes(link.href))
+              
               return <Link
                 key={link.name}
                 href={link.href}
-                className={`relative flex h-[76px] items-center text-[14px]  ${
+                className={`relative flex h-19 items-center text-[14px]  ${
                   isActive
                     ? "font-semibold text-gray-900 after:absolute after:bottom-0 after:left-0 after:h-0.75 after:w-full after:bg-orange-500 after:content-['']"
                     : "font-medium text-gray-700 transition-colors hover:text-gray-950"
-                }`}
+                }`} 
               >
                 {link.name}
               </Link>
@@ -162,5 +166,8 @@ export default function Navbar() {
 
     
          </header>
+        :
+        <div></div>
+    
   );
 }

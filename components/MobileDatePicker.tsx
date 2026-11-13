@@ -21,27 +21,23 @@ import { Calendar } from "@/components/ui/calendar";
 import { Button } from "@/components/ui/button";
 import useOutsideClick from "@/hooks/useOutsideClick";
 import {Card, CardContent} from "@/components/ui/card"
+import { useSearchContext } from "./Experiences/SearchContext";
 
 
 type DateRangeDrawerProps = {
-  selected: DateRange | undefined;
-  appliedDate: DateRange | undefined;
-  onSelect: (range: DateRange | undefined) => void;
-  onApply: () => void;
+  numberOfMonths?: number;
   className?: string | null;
 };
 
 export function DateRangeDrawer({
-  selected,
-  appliedDate,
-  onSelect,
-  onApply,
+  numberOfMonths=5,
   className
 }: DateRangeDrawerProps) {
   
   const [open, setOpen] = React.useState(false);
   const firstMonth = startOfMonth(new Date());
   const drawerRef = React.useRef<HTMLDivElement>(null);
+  const {dateRange,appliedDateRange,setAppliedDateRange,setDateRange} = useSearchContext()
 
   useOutsideClick(drawerRef,()=>setOpen(false))
 
@@ -57,11 +53,15 @@ export function DateRangeDrawer({
           <div className="flex gap-2 items-center">
             <CalIcon className="font-bold" />
             
-                {appliedDate?.from
-                ? appliedDate.to
-                  ? `${format(appliedDate.from, "MMM d, yyyy")} – ${format(appliedDate.to, "MMM d, yyyy")}`
-                  : format(appliedDate.from, "MMM d, yyyy")
-                  : <div className="max-[1010px]:ml-4">Check in — <br className="hidden max-[1010px]:min-[960px]:block"/>Check out</div>}
+                {appliedDateRange?.from
+                ? appliedDateRange.to
+                  ?
+                    <div className="flex gap-1 flex-wrap">
+                      <span>{format(appliedDateRange.from, "MMM d, yyyy")} –</span> 
+                      <span>{format(appliedDateRange.to, "MMM d, yyyy")}</span>
+                    </div>
+                  : format(appliedDateRange.from, "MMM d, yyyy")
+                  : <div className="max-[1010px]:ml-4 flex gap-1 flex-wrap"><span>Check in —</span><span> Check out</span></div>}
           </div>
           </button>
         }
@@ -73,6 +73,7 @@ export function DateRangeDrawer({
       <DrawerContent
         className={`${className} flex h-[80dvh] max-h-[90dvh] flex-col gap-0 overflow-hidden rounded-t-[28px] border-0 bg-white p-0 text-neutral-900`}
         ref={drawerRef}
+        
       >
   
         <div className="shrink-0 px-5 pb-4 pt-3">
@@ -101,7 +102,7 @@ export function DateRangeDrawer({
           <Card className="w-full">
             <CardContent className="p-3 sm:p-4">
               <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,18rem),1fr))] gap-4">
-                {Array.from({ length: 5 }, (_, index) => (
+                {Array.from({ length: numberOfMonths }, (_, index) => (
                   <div
                     key={index}
                     className="min-w-0 rounded-lg border p-2"
@@ -109,8 +110,8 @@ export function DateRangeDrawer({
                     <Calendar
                       mode="range"
                       month={addMonths(firstMonth, index)}
-                      selected={selected}
-                      onSelect={onSelect}
+                      selected={dateRange}
+                      onSelect={setDateRange}
                       max={20}
                       disabled={{ before: startOfDay(new Date()) }}
                       showOutsideDays={false} 
@@ -139,8 +140,8 @@ export function DateRangeDrawer({
         <div className="flex shrink-0 justify-between border-t bg-white px-5 py-4">
           <Button
             
-            onClick={() => onSelect(undefined)}
-            disabled={!selected}
+            onClick={() => setDateRange(undefined)}
+            disabled={!dateRange}
             className={"p-3"}
           >
             Clear
@@ -149,13 +150,13 @@ export function DateRangeDrawer({
           <Button
             className="bg-orange-500 text-white hover:bg-orange-600 p-3"
             onClick={() => {
-              onApply();
+              setAppliedDateRange(dateRange);
               setOpen(false);
             }}
             disabled={
-              !selected?.from ||
-              !selected?.to ||
-              selected.from.getTime() === selected.to.getTime()
+              !dateRange?.from ||
+              !dateRange?.to ||
+              dateRange.from.getTime() === dateRange.to.getTime()
             }
           >
             Apply

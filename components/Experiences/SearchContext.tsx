@@ -3,6 +3,7 @@
 import { createContext, useContext, useState } from "react";
 import destinations from "../Experiences/mockup.json"
 import { DateRange } from "react-day-picker";
+import { LucideIcon } from "lucide-react";
 
 export type Destination = {
   id: string;
@@ -10,11 +11,19 @@ export type Destination = {
   region: string;
   imageUrl: string;
   experienceCount: number;
+  description:string;
   categories: string[];
   rating: number;
   reviewCount: number;
   price: number;
+  gallery: string[];
 };
+export type Feature = {
+  feature: string;
+  ICON: LucideIcon;
+  title: string;
+  description: string;
+}
 
 type SearchContextType = {
   likedCards: string[];

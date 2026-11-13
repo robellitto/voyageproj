@@ -112,6 +112,34 @@
     display: none;
   }
 }
+@utility button-shadow-left {
+    background:
+        linear-gradient(to right, rgb(0 0 0 / 30%), transparent 90%),
+        radial-gradient(
+            ellipse at center left,
+            rgb(0 0 0 / 60%),
+            transparent 70%
+        );
+}
+
+@utility button-shadow-right {
+    background:
+        linear-gradient(to left, rgb(0 0 0 / 30%), transparent 90%),
+        radial-gradient(
+            ellipse at center right,
+            rgb(0 0 0 / 60%),
+            transparent 90%
+        );
+}
+
+@utility button-shadow-left-hover {
+    @apply button-shadow-left transition-all duration-200 opacity-40 hover:opacity-60 active:opacity-60  ;
+}
+
+@utility button-shadow-right-hover {
+    @apply button-shadow-right transition-all duration-200 opacity-40 hover:opacity-60 active:opacity-60;
+}
+
 @utility responsive-grid {
   @apply relative 
     grid
@@ -122,6 +150,156 @@
     min-[1800px]:grid-cols-5
     gap-3;
 }
+/* =========================================
+   HOTello REUSABLE UTILITIES
+========================================= */
+
+/* Dashboard cards */
+@utility hotello-card {
+  background: white;
+  border: 1px solid #edf0f7;
+  border-radius: 24px;
+  box-shadow: 0 8px 30px rgba(16, 37, 68, 0.055);
+  transition: box-shadow 200ms ease;
+}
+
+@utility hotello-card-hover {
+  transition: all 200ms ease;
+
+  &:hover {
+    box-shadow: 0 12px 35px rgba(16, 37, 68, 0.10);
+    transform: translateY(-2px);
+  }
+}
+
+/* Main orange button */
+@utility hotello-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 24px;
+  background: #ff6900;
+  color: white;
+  font-weight: 600;
+  border-radius: 999px;
+  box-shadow: 0 8px 20px rgba(255, 105, 0, 0.22);
+  transition: all 200ms ease;
+
+  &:hover {
+    background: #ed5d00;
+    transform: translateY(-1px);
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+/* Sidebar */
+@utility hotello-sidebar {
+  background: white;
+  border-right: 1px solid #edf0f7;
+  box-shadow: 4px 0 25px rgba(16, 37, 68, 0.035);
+}
+
+/* Sidebar navigation item */
+@utility hotello-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  color: #354763;
+  border-radius: 15px;
+  transition: all 200ms ease;
+
+  &:hover {
+    background: #fff2e8;
+    color: #ff6900;
+  }
+}
+
+/* Active sidebar item */
+@utility hotello-nav-active {
+  background: #ff6900;
+  color: white;
+  box-shadow: 0 6px 16px rgba(255, 105, 0, 0.18);
+}
+
+/* Search input */
+@utility hotello-search {
+  width: 100%;
+  background: #f5f6fa;
+  border: 1px solid #edf0f7;
+  border-radius: 999px;
+  padding: 14px 20px;
+  color: #102544;
+  outline: none;
+  transition: all 200ms ease;
+
+  &:focus {
+    background: white;
+    border-color: #ffab75;
+    box-shadow: 0 0 0 3px rgba(255, 105, 0, 0.08);
+  }
+
+  &::placeholder {
+    color: #929db1;
+  }
+}
+
+/* Status badges */
+@utility hotello-status-available {
+  background: #e5f8f0;
+  color: #10a878;
+}
+
+@utility hotello-status-occupied {
+  background: #eaf2ff;
+  color: #1768eb;
+}
+
+@utility hotello-status-dirty {
+  background: #fff1e3;
+  color: #ff8a1c;
+}
+
+@utility hotello-status-cleaning {
+  background: #f3eaff;
+  color: #9252e8;
+}
+
+@utility hotello-status-danger {
+  background: #fff0f0;
+  color: #f04444;
+}
+
+/* Glass-like background */
+@utility hotello-glass {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(237, 240, 247, 0.9);
+}
+
+/* Dashboard hero */
+@utility hotello-hero {
+  background: linear-gradient(
+    115deg,
+    #fff1e6 0%,
+    #ffeadb 45%,
+    #f9e4d5 100%
+  );
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+/* Mobile bottom navigation */
+@utility hotello-bottom-nav {
+  background: rgba(255, 255, 255, 0.96);
+  border-top: 1px solid #edf0f7;
+  backdrop-filter: blur(16px);
+  box-shadow: 0 -6px 25px rgba(16, 37, 68, 0.05);
+}
 
 @theme {
   --color-button-light: #FD7922;
@@ -129,7 +307,56 @@
   --color-text-header: #fc640d;
   --color-text-input: #9AB4BE;
   --shadow-outline: 0 0 2px rgba(0, 0, 0, 0.3);
+  --shadow-outline-lg: 0 0 4px rgba(0, 0, 0, 0.3);
   --breakpoint-xss: 340px;
+
+  /* Brand colors */
+  --color-hotello-orange: #ff6900;
+  --color-hotello-orange-hover: #ed5d00;
+  --color-hotello-orange-light: #fff0e3;
+
+  /* Text colors */
+  --color-hotello-navy: #102544;
+  --color-hotello-teal: #07576b;
+  --color-hotello-muted: #75839c;
+
+  /* Background colors */
+  --color-hotello-background: #f8f9fd;
+  --color-hotello-white: #ffffff;
+  --color-hotello-border: #edf0f7;
+
+  /* Status colors */
+  --color-hotello-success: #10a878;
+  --color-hotello-success-light: #e5f8f0;
+
+  --color-hotello-blue: #1768eb;
+  --color-hotello-blue-light: #edf4ff;
+
+  --color-hotello-warning: #ff8a1c;
+  --color-hotello-warning-light: #fff1e3;
+
+  --color-hotello-purple: #9252e8;
+  --color-hotello-purple-light: #f3eaff;
+
+  --color-hotello-danger: #f04444;
+  --color-hotello-danger-light: #fff0f0;
+
+  /* Border radius */
+  --radius-hotello: 24px;
+  --radius-hotello-sm: 14px;
+
+  /* Shadows */
+  --shadow-hotello-card:
+    0 8px 30px rgba(16, 37, 68, 0.055);
+
+  --shadow-hotello-hover:
+    0 12px 35px rgba(16, 37, 68, 0.10);
+
+  --shadow-hotello-orange:
+    0 8px 20px rgba(255, 105, 0, 0.22);
+
+  --shadow-hotello-sidebar:
+    4px 0 25px rgba(16, 37, 68, 0.035);
 }
 
 @media(max-width:640px){

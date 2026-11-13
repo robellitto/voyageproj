@@ -461,7 +461,7 @@ export default function InfiniteCardSlider({
             left-0
             z-20
             w-3
-            bg-gradient-to-r
+            bg-linear-to-r
             from-white
             via-white/80
             to-transparent
@@ -479,7 +479,7 @@ export default function InfiniteCardSlider({
             right-0
             z-20
             w-3
-            bg-gradient-to-l
+            bg-linear-to-l
             from-white
             via-white/80
             to-transparent

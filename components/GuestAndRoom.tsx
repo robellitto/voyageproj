@@ -13,14 +13,12 @@ import {
   SelectValue,
 } from "@/components/ui/select"
 import { useState } from "react";
+import { useSearchContext } from "./Experiences/SearchContext";
 
 
 type NumberOfGuestAndRoomPickerProps = {
-  guest?: string | number | null;
-  onGuestChange?: (guestNumber: number) => void;
-  room?: string | number |null;
-  onRoomChange?: (roomNumber: number) => void;
   className?: string;
+  onlyInclude?: "room" | "guest";
 };
 
 type GuestAndRoomChoice = {
@@ -42,9 +40,10 @@ const RoomNumberChoice: GuestAndRoomChoice[] = [
   { label: "4 Rooms", value: "4" },
   { label: "5 Rooms", value: "5" },
 ]
-export default function NumberOfGuestAndRoomPicker ({guest,onGuestChange,room, onRoomChange, className}: NumberOfGuestAndRoomPickerProps){
+export default function NumberOfGuestAndRoomPicker ({ className,onlyInclude}: NumberOfGuestAndRoomPickerProps){
     const [inputGiven,setInputGiven] = useState<boolean>(false)
     const [open,setOpen] = useState<boolean>(false)
+    const {guest,setGuest,room,setRoom} = useSearchContext()
     return (
          <Popover open={open} onOpenChange={setOpen}>
             <PopoverTrigger render={
@@ -52,8 +51,12 @@ export default function NumberOfGuestAndRoomPicker ({guest,onGuestChange,room, o
                     <div className="flex gap-3">
                         <UserRound className="w-5 h-auto"/> 
                         <span className="flex max-[1045px]:min-[960px]:flex-col gap-1 ">
-                            <span className="text-sm">{`${guest} ${Number(guest) > 1 ? "Guests" : "Guest"} -`}</span>  
-                            <span className="text-sm self-start">{`${room} ${Number(room) > 1 ? "Rooms" : "Room"}`}</span>
+                            {(onlyInclude === "guest" || !onlyInclude) && 
+                                <span className="text-sm">
+                                    {`${guest} ${Number(guest) > 1 ? "Guests" : "Guest"} ${!onlyInclude ? "-": ""}`}
+                                </span> }
+                             
+                            {(onlyInclude === "room" || !onlyInclude) &&<span className="text-sm self-start">{`${room} ${Number(room) > 1 ? "Rooms" : "Room"}`}</span>}
                         </span>
                     </div> 
                     <ChevronDown className="w-5 h-auto justify-self-end"/> 
@@ -62,13 +65,14 @@ export default function NumberOfGuestAndRoomPicker ({guest,onGuestChange,room, o
 
             <PopoverContent align="start" className="w-(--anchor-width)">
                 <div className="flex flex-col gap-2 w-full">
+                    { (onlyInclude === "guest" || !onlyInclude) &&
                     <div className="flex items-center gap-2">
                         <label>Guests:</label>
                         <Select items={GuestNumberChoice}
                                 value={guest != null ? String(guest) : ''}
                                 onValueChange={(value) => {
                                     if (value && value !== 'placeholder') {
-                                        onGuestChange?.(Number(value));
+                                        setGuest(Number(value));
                                         guest && room && setInputGiven(true)
                                     }
                                     }}>
@@ -88,14 +92,15 @@ export default function NumberOfGuestAndRoomPicker ({guest,onGuestChange,room, o
                             </SelectContent>
                         </Select>
                     </div>
-                    
+                    }   
+                    { (onlyInclude === "room" || !onlyInclude) &&
                     <div className="flex items-center gap-2">
                         <label>Rooms:</label>
                         <Select items={RoomNumberChoice}
                                 value={room != null ? String(room) : ''}
                                 onValueChange={(value) => {
                                     if (value && value !== 'placeholder') {
-                                        onRoomChange?.(Number(value));
+                                        setRoom(Number(value));
                                         guest && room && setInputGiven(true)
                                     }
                                     }}>
@@ -114,10 +119,11 @@ export default function NumberOfGuestAndRoomPicker ({guest,onGuestChange,room, o
                             </SelectContent>
                         </Select>
                     </div>
+                    }
                     <div className="flex justify-between mt-2 ">
                         <button className="py-3 px-5 bg-text-header text-white rounded-[6px]" 
-                                onClick={()=>{onGuestChange?.(1);
-                                              onRoomChange?.(1)}}>
+                                onClick={()=>{setGuest(1);
+                                              setRoom(1)}}>
                             Clear
                         </button>
                         <button className="py-3 px-5 bg-text-main text-white rounded-[6px]" 

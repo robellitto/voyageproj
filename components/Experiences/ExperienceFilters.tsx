@@ -105,7 +105,7 @@ export default function ExperienceFilter( {className}: ExperienceFilterProps){
                     <LayoutDashboard className="w-4 h-auto "/>Experience Categories
                 </AccordionTrigger>
 
-                <AccordionContent className={` overflow-auto min-[1000px]:h-60 h-auto md:scrollbar-hide p-2 bg-gray-100 `}>
+                <AccordionContent className={` overflow-auto h-60  md:scrollbar-hide p-2 bg-gray-100 `}>
                     <ToggleGroup 
                         
     
@@ -114,7 +114,7 @@ export default function ExperienceFilter( {className}: ExperienceFilterProps){
                         onValueChange={(value) => {
                             if (value) setSelected(value[0]);
                         }}
-                        className="flex h-auto w-full flex-col items-stretch gap-1 max-[1000px]:grid max-[1000px]:grid-cols-2"
+                        className="flex h-auto w-full flex-col items-stretch gap-1 "
                         aria-label="Experience categories">
                         {
                             experienceCategories.map(

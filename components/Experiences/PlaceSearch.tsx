@@ -64,13 +64,11 @@ export default function ExperienceSearch(){
             
             <SearchBar2 className={`rounded-xl ${fillSearchError && !search ? `border-2 border-red-500 ` : "border-none"} shadow-outline`} />
             
-            <DateRangeDrawer selected={dateRange} appliedDate={appliedDateRange} onSelect={setDateRange}  onApply={() => setAppliedDateRange(dateRange)}
-                             className={` flex-1 rounded-xl text-text-main max-[960px]:py-3 shadow-outline
+            <DateRangeDrawer className={` flex-1 rounded-xl text-text-main max-[960px]:py-3 shadow-outline
                                 
                                 ${fillDateError && !appliedDateRange ? `border-2 border-red-500 ` : "border-none"}`}/>
             
-            <NumberOfGuestAndRoomPicker room={room} onRoomChange={setRoom} guest={guest} onGuestChange={setGuest} 
-                                        className=" flex-1 shadow-outline rounded-xl max-[960px]:py-2"/>
+            <NumberOfGuestAndRoomPicker className=" flex-1 shadow-outline rounded-xl max-[960px]:py-2"  />
 
             <button className={`flex gap-1  bg-button-light text-white items-center justify-center self-stretch rounded-full 
                                 max-xss:py-3 sm:rounded-xl  max-[730px]:px-5 px-10 max-[960px]:py-2`}
