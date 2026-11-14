@@ -31,11 +31,10 @@ export default function ExperienceSearch(){
     function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
 
-    if (!search || !appliedDateRange){
-        setFillSearchError(!search)
-        setFillDateError(!appliedDateRange)
+    if (!search && !appliedDateRange){
+        setFillSearchError(true)
         return
-      } else{
+      } else {
         setFillSearchError(false); setFillDateError(false)
       }
 

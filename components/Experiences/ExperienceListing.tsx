@@ -13,7 +13,6 @@ import { useSpecificFilter } from "@/contexts/SpecificFilter";
 import FiltersDrawer from "./FiltersDrawer";
 import handleFilter from "@/handlers/handleFilter";
 import { useRouter, useSearchParams } from "next/navigation";
-import { resetNavigationLockToPending } from "next/dist/client/components/segment-cache/navigation-testing-lock";
 
 
 const categories = [

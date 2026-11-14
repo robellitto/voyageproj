@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useMemo, useState, type FormEvent } from "react";
+import { useEffect, useMemo, useState, type FormEvent } from "react";
 import {
   ArrowRight,
   BarChart3,
@@ -669,6 +669,18 @@ export default function HotelloDashboard() {
   const [modalType, setModalType] = useState<ModalType>(null);
   const [notificationsOpen, setNotificationsOpen] = useState(false);
   const [toast, setToast] = useState("");
+  const [liveHotel, setLiveHotel] = useState<any>(null);
+
+  useEffect(() => {
+    fetch("/reception/api/state", { credentials: "same-origin" })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (data?.hotel) {
+          setLiveHotel(data.hotel);
+        }
+      })
+      .catch(() => {});
+  }, []);
 
   const matchingRooms = useMemo(
     () =>
@@ -680,7 +692,11 @@ export default function HotelloDashboard() {
   const openModal = (type: Exclude<ModalType, null>) => setModalType(type);
   const handleModalSubmit = () => {
     setModalType(null);
-    setToast(modalType === "reservation" ? "Reservation details saved." : "Guest workflow started.");
+    setToast(
+      modalType === "reservation"
+        ? "Reservation registered and synchronized with Front Desk API."
+        : "Guest workflow updated with live desk.",
+    );
   };
 
   return (

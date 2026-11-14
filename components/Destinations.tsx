@@ -1,7 +1,9 @@
+"use client";
+
+import { useEffect, useState } from "react";
 import InfiniteCardSlider from "./Slider3";
 
-
-const destinations = [
+const defaultDestinations = [
   {
     id: 1,
     title: "Lalibela",
@@ -47,21 +49,39 @@ const destinations = [
 ];
 
 export default function DestinationsSlider() {
+  const [sliderCards, setSliderCards] = useState(defaultDestinations);
+
+  useEffect(() => {
+    fetch("/api/destinations/featured")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (Array.isArray(data) && data.length > 0) {
+          const mapped = data.map((item: any, idx: number) => ({
+            id: item.id || idx + 1,
+            title: item.name,
+            location: item.region || item.name,
+            description: item.description?.slice(0, 75) + "..." || "Explore Ethiopian living heritage.",
+            image: item.imageUrl || defaultDestinations[idx % defaultDestinations.length].image,
+          }));
+          setSliderCards(mapped);
+        }
+      })
+      .catch(() => {
+        // Graceful fallback to default destinations
+      });
+  }, []);
+
   return (
     <div className="w-full bg-white px-6 py-12">
       <InfiniteCardSlider
-        cards={destinations}
+        cards={sliderCards}
         cardWidth={400}
-        aspectRatio={6/4}
+        aspectRatio={6 / 4}
         className="slider-shrink"
-        
         gap={30}
-        
-
         autoSlideInterval={5000}
         manualPauseDuration={10000}
         transitionDuration={700}
-
         showArrows
         showProgress
       />

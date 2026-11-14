@@ -3,7 +3,7 @@
     "id": "addis-ababa",
     "name": "Addis Ababa",
     "region": "Addis Ababa",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-addis-ababa/1000/640",
+    "imageUrl": "/images/hotels/sheraton-addis.jpg",
     "experienceCount": 9,
     "categories": [
       "food-drink",
@@ -15,17 +15,17 @@
     "price": 3500,
     "description": "Addis Ababa is Ethiopia’s energetic capital, where contemporary city life meets a rich history and deeply rooted traditions. Explore the National Museum and its archaeological treasures, browse colorful markets, and discover neighborhoods filled with cafés, restaurants, galleries, and music. The city is also an ideal place to experience Ethiopia’s celebrated coffee culture, from traditional coffee ceremonies to modern specialty cafés. With its panoramic viewpoints, museums, diverse cuisine, and lively cultural scene, Addis Ababa offers a rewarding introduction to the country before heading into the highlands or other regions.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-addis-ababa-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-addis-ababa-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-addis-ababa-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-addis-ababa-4/1000/640"
+      "/images/hotels/sheraton-addis.jpg",
+      "/images/hotels/hyatt-regency-addis.jpg",
+      "/images/hotels/ethiopian-skylight.jpg",
+      "/images/hotels/radisson-blu-addis.jpg"
     ]
   },
   {
     "id": "lalibela",
     "name": "Lalibela",
     "region": "Amhara",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-lalibela/1000/640",
+    "imageUrl": "/lalibela.jpg",
     "experienceCount": 4,
     "categories": [
       "arts-crafts",
@@ -37,17 +37,17 @@
     "price": 4200,
     "description": "Lalibela is renowned for its extraordinary medieval churches carved directly into solid rock, a remarkable expression of Ethiopian architecture, craftsmanship, and Orthodox Christian tradition. Walk between sunken courtyards, tunnels, and monolithic sanctuaries, and take time to appreciate the atmosphere of prayer and pilgrimage that continues to shape the town. Beyond the churches, the surrounding highlands offer scenic trails, rural villages, and expansive mountain views. A visit can combine cultural discovery with local food, traditional coffee, and conversations about the history and living traditions that make Lalibela one of Ethiopia’s most distinctive destinations.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-lalibela-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-lalibela-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-lalibela-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-lalibela-4/1000/640"
+      "/lalibela.jpg",
+      "/images/hotels/mezena-resort-lalibela.jpg",
+      "/images/hotels/mountain-view-lalibela.jpg",
+      "/images/hotels/maribela-hotel-lalibela.jpg"
     ]
   },
   {
     "id": "simien-mountains",
     "name": "Simien Mountains",
     "region": "Amhara",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-simien-mountains/1000/640",
+    "imageUrl": "/simen.jpg",
     "experienceCount": 2,
     "categories": [
       "adventure",
@@ -58,17 +58,17 @@
     "price": 5800,
     "description": "The Simien Mountains are known for immense escarpments, jagged peaks, deep valleys, and sweeping views across Ethiopia’s northern highlands. Walking routes pass through dramatic alpine scenery, open grasslands, and rocky ridgelines, with opportunities to observe wildlife such as Gelada baboons and, in suitable areas, Walia ibex. ",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-simien-mountains-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-simien-mountains-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-simien-mountains-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-simien-mountains-4/1000/640"
+      "/simen.jpg",
+      "/images/hotels/limalimo-lodge.jpg",
+      "/images/hotels/simien-mountain-lodge.jpg",
+      "/images/rooms/deluxe-king.jpg"
     ]
   },
   {
     "id": "gondar",
     "name": "Gondar",
     "region": "Amhara",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-gondar/1000/640",
+    "imageUrl": "/gondar.jpg",
     "experienceCount": 3,
     "categories": [
       "cultural-heritage",
@@ -80,17 +80,17 @@
     "price": 2800,
     "description": "Gondar, once an imperial capital, is celebrated for its historic castles, churches, and distinctive royal architecture. The Fasil Ghebbi fortified complex brings together stone palaces and courtyards that reflect centuries of Ethiopian history, while nearby Debre Berhan Selassie is known for its richly decorated interior. Exploring the old city reveals lively markets, traditional cafés, and local crafts alongside these landmarks. Gondar also makes a useful base for trips into the surrounding Amhara highlands and toward the Simien Mountains. It is especially appealing to visitors interested in architecture, history, religious art, and the stories of Ethiopia’s former rulers.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-gondar-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-gondar-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-gondar-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-gondar-4/1000/640"
+      "/gondar.jpg",
+      "/images/hotels/gondar-hills-resort.jpg",
+      "/images/hotels/goha-hotel-gondar.jpg",
+      "/images/hotels/florida-international-gondar.jpg"
     ]
   },
   {
     "id": "danakil-depression",
     "name": "Danakil Depression",
     "region": "Afar",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-danakil-depression/1000/640",
+    "imageUrl": "/danakil.jpg",
     "experienceCount": 2,
     "categories": [
       "nature-outdoor",
@@ -101,17 +101,17 @@
     "price": 6500,
     "description": "The Danakil Depression is one of Ethiopia’s most unusual landscapes, shaped by volcanic activity, salt deposits, and intense desert conditions. Depending on the route and current access, journeys may include vast salt flats, vivid mineral formations around Dallol, and views of volcanic terrain near Erta Ale. The scenery can feel almost otherworldly, with striking colors and immense open horizons. Travel here requires careful planning with experienced local operators because heat, remoteness, road conditions, and access restrictions can make visits challenging. For prepared travelers, the region offers a rare opportunity to experience the geological forces that continue to shape the Afar landscape.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-danakil-depression-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-danakil-depression-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-danakil-depression-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-danakil-depression-4/1000/640"
+      "/danakil.jpg",
+      "/images/hotels/kuriftu-lake-tana.jpg",
+      "/images/hotels/avanti-blue-nile.jpg",
+      "/images/rooms/executive-suite.jpg"
     ]
   },
   {
     "id": "bahir-dar",
     "name": "Bahir Dar",
     "region": "Amhara",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-bahir-dar/1000/640",
+    "imageUrl": "/images/hotels/kuriftu-lake-tana.jpg",
     "experienceCount": 4,
     "categories": [
       "nature-outdoor",
@@ -123,17 +123,17 @@
     "price": 3000,
     "description": "Bahir Dar sits beside Lake Tana, Ethiopia’s largest lake, and offers a relaxed base for exploring the water, nearby monasteries, and the Blue Nile region. Boat trips can reveal lakeside scenery, birdlife, and historic religious sites on islands and peninsulas, while the town itself has a pleasant waterfront, markets, cafés, and restaurants serving local fish dishes. Excursions toward the Blue Nile Falls introduce visitors to river landscapes and rural walking routes, with seasonal water levels affecting the appearance of the falls. Bahir Dar is well suited to travelers looking for a combination of nature, culture, and an easygoing lakeside atmosphere.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-bahir-dar-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-bahir-dar-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-bahir-dar-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-bahir-dar-4/1000/640"
+      "/images/hotels/kuriftu-lake-tana.jpg",
+      "/images/hotels/avanti-blue-nile.jpg",
+      "/images/hotels/blue-nile-resort.jpg",
+      "/images/hotels/jacaranda-hotel.jpg"
     ]
   },
   {
     "id": "axum",
     "name": "Axum",
     "region": "Tigray",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-axum/1000/640",
+    "imageUrl": "/axum.jpg",
     "experienceCount": 2,
     "categories": [
       "cultural-heritage",
@@ -144,17 +144,17 @@
     "price": 3900,
     "description": "Axum was the center of the ancient Aksumite civilization, a major power in the Horn of Africa whose history is visible in monumental stone stelae, archaeological remains, and important religious traditions. Visitors can explore the stelae field, historic ruins, and sites associated with the city’s royal past, while local churches and museums help explain its continuing cultural significance. The town offers a quieter pace than Ethiopia’s largest cities and provides context for the region’s long history of trade, craftsmanship, and Christianity. Because access to some northern areas can change, travelers should check current local conditions before planning a visit.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-axum-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-axum-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-axum-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-axum-4/1000/640"
+      "/axum.jpg",
+      "/images/hotels/sheraton-addis.jpg",
+      "/images/rooms/deluxe-king.jpg",
+      "/images/rooms/traditional-tukul.jpg"
     ]
   },
   {
     "id": "harar",
     "name": "Harar Jugol",
     "region": "Harari",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-harar/1000/640",
+    "imageUrl": "/harar.jpg",
     "experienceCount": 5,
     "categories": [
       "arts-crafts",
@@ -166,17 +166,17 @@
     "price": 2600,
     "description": "Harar Jugol is a historic walled city known for its narrow lanes, colorful houses, lively markets, and distinctive Harari cultural heritage. Walking through the old town reveals traditional architecture, small shops, mosques, and courtyards that reflect the city’s long role as a center of trade and learning. Visitors can sample local foods, discover woven goods and crafts, and learn about the traditions preserved by Harari families. The wider area offers additional cultural experiences and views of the surrounding landscape. Harar is particularly rewarding for travelers who enjoy exploring on foot, photographing architectural details, and learning about the everyday life of a historic city.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-harar-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-harar-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-harar-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-harar-4/1000/640"
+      "/harar.jpg",
+      "/images/hotels/gondar-hills-resort.jpg",
+      "/images/rooms/traditional-tukul.jpg",
+      "/images/rooms/deluxe-king.jpg"
     ]
   },
   {
     "id": "hawassa",
     "name": "Hawassa",
     "region": "Sidama",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-hawassa/1000/640",
+    "imageUrl": "/images/hotels/haile-resort-hawassa.jpg",
     "experienceCount": 5,
     "categories": [
       "wellness-relaxation",
@@ -188,17 +188,17 @@
     "price": 3200,
     "description": "Hawassa is a welcoming lakeside city on the shores of Lake Hawassa, popular for its relaxed pace, waterfront walks, and birdlife. The lakefront is a good place to watch local fishing activity, enjoy freshly prepared fish, or spend a quiet afternoon at a café overlooking the water. Nearby nature areas offer opportunities to see birds and other wildlife, while the city’s markets and restaurants provide a glimpse of everyday life in the Sidama region. Hawassa works well as a restful stop on a southern Ethiopia itinerary, combining easy outdoor activities, regional food, and pleasant views without requiring a demanding schedule.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-hawassa-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-hawassa-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-hawassa-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-hawassa-4/1000/640"
+      "/images/hotels/haile-resort-hawassa.jpg",
+      "/images/hotels/south-star-hawassa.jpg",
+      "/images/hotels/lewi-resort-hawassa.jpg",
+      "/images/hotels/ker-awud-hawassa.jpg"
     ]
   },
   {
     "id": "bale-mountains",
     "name": "Bale Mountains",
     "region": "Oromia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-bale-mountains/1000/640",
+    "imageUrl": "/simen.jpg",
     "experienceCount": 5,
     "categories": [
       "adventure",
@@ -210,17 +210,16 @@
     "price": 6200,
     "description": "The Bale Mountains contain a striking range of landscapes, from high Afro-alpine plateaus and open moorlands to forests and deep valleys. The area is known for unusual highland wildlife, including Ethiopian wolves in suitable habitats, as well as endemic birds and other mammals. Visitors can take guided day walks, explore scenic viewpoints, or arrange longer treks through remote terrain. Temperatures can be cold at altitude and conditions vary between habitats, so layers, sturdy footwear, and local guidance are useful. The Bale Mountains appeal to hikers, wildlife enthusiasts, photographers, and anyone hoping to experience a quieter side of Ethiopia’s natural heritage.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-bale-mountains-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-bale-mountains-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-bale-mountains-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-bale-mountains-4/1000/640"
+      "/simen.jpg",
+      "/images/hotels/limalimo-lodge.jpg",
+      "/images/rooms/deluxe-king.jpg"
     ]
   },
   {
     "id": "awash-national-park",
     "name": "Awash National Park",
     "region": "Afar",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-awash-national-park/1000/640",
+    "imageUrl": "/images/hotels/kuriftu-bishoftu.jpg",
     "experienceCount": 4,
     "categories": [
       "wildlife-safari",
@@ -231,17 +230,16 @@
     "price": 4500,
     "description": "Awash National Park protects a mix of open savanna, dry woodland, volcanic features, and riverine habitat in the Rift Valley region. Visitors may encounter antelope and other wildlife, enjoy birdwatching, and explore viewpoints around the Awash River and its falls. The park’s landscape feels very different from Ethiopia’s cooler highlands, with broad horizons, warm weather, and distinctive dry-country vegetation. A guided drive or carefully planned walk can help visitors learn about the area’s ecology and geology. Wildlife sightings vary by season and location, so it is best to approach the park as a landscape and nature experience rather than expecting guaranteed animal encounters.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-awash-national-park-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-awash-national-park-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-awash-national-park-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-awash-national-park-4/1000/640"
+      "/images/hotels/kuriftu-bishoftu.jpg",
+      "/images/hotels/asham-africa-resort.jpg",
+      "/images/rooms/traditional-tukul.jpg"
     ]
   },
   {
     "id": "omo-valley",
     "name": "Lower Omo Valley",
     "region": "South Ethiopia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-omo-valley/1000/640",
+    "imageUrl": "/images/hotels/paradise-lodge-arba-minch.jpg",
     "experienceCount": 1,
     "categories": [
       "community-volunteering"
@@ -251,17 +249,16 @@
     "price": 2700,
     "description": "The Lower Omo Valley is a culturally diverse region of southern Ethiopia, with communities whose languages, traditions, livelihoods, and relationships with the land differ across the area. A thoughtful visit can include guided introductions to local history, markets, landscapes, and community-led cultural experiences. Travelers should choose responsible guides and ask permission before taking photographs, treating people as hosts rather than attractions. The region also features river valleys, open plains, and changing rural scenery. Because travel distances can be long and local customs vary, a well-planned itinerary allows time for respectful encounters and a better understanding of the communities who live there.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-omo-valley-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-omo-valley-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-omo-valley-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-omo-valley-4/1000/640"
+      "/images/hotels/paradise-lodge-arba-minch.jpg",
+      "/images/rooms/traditional-tukul.jpg",
+      "/images/rooms/deluxe-king.jpg"
     ]
   },
   {
     "id": "arba-minch",
     "name": "Arba Minch",
     "region": "South Ethiopia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-arba-minch/1000/640",
+    "imageUrl": "/images/hotels/paradise-lodge-arba-minch.jpg",
     "experienceCount": 1,
     "categories": [
       "wildlife-safari"
@@ -271,17 +268,17 @@
     "price": 3600,
     "description": "Arba Minch is a destination in South Ethiopia with opportunities to explore local landscapes, culture, and everyday life. Visitors can use time here to learn about the area's history and traditions, sample regional food, and discover nearby places with a local guide. Depending on the season and local conditions, walks, photography, and nature-focused outings may add to the visit. Planning ahead and following local guidance helps make the experience more comfortable, respectful, and rewarding.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-arba-minch-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-arba-minch-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-arba-minch-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-arba-minch-4/1000/640"
+      "/images/hotels/paradise-lodge-arba-minch.jpg",
+      "/images/hotels/haile-resort-arba-minch.jpg",
+      "/images/hotels/mora-heights-arba-minch.jpg",
+      "/images/rooms/traditional-tukul.jpg"
     ]
   },
   {
     "id": "konso",
     "name": "Konso Cultural Landscape",
     "region": "South Ethiopia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-konso/1000/640",
+    "imageUrl": "/images/hotels/paradise-lodge-arba-minch.jpg",
     "experienceCount": 4,
     "categories": [
       "community-volunteering",
@@ -293,17 +290,15 @@
     "price": 4100,
     "description": "The Konso Cultural Landscape is known for its carefully terraced hillsides, fortified settlements, and distinctive traditions of community organization and land management. Walking through villages with a knowledgeable local guide can reveal stone walls, traditional structures, and the agricultural systems developed to make productive use of steep terrain. The landscape reflects generations of collective work and adaptation to local conditions. Visitors can learn about Konso history, craftsmanship, and contemporary life while supporting local guides and community businesses. The destination is best experienced at a respectful pace, with time to appreciate both the engineering of the terraces and the living culture that continues around them.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-konso-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-konso-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-konso-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-konso-4/1000/640"
+      "/images/hotels/paradise-lodge-arba-minch.jpg",
+      "/images/rooms/traditional-tukul.jpg"
     ]
   },
   {
     "id": "lake-tana",
     "name": "Lake Tana",
     "region": "Amhara",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-lake-tana/1000/640",
+    "imageUrl": "/images/hotels/kuriftu-lake-tana.jpg",
     "experienceCount": 5,
     "categories": [
       "adventure",
@@ -315,17 +310,17 @@
     "price": 2900,
     "description": "Lake Tana is Ethiopia’s largest lake and the source of the Blue Nile. Its broad waters, green shoreline, and islands create a peaceful setting for boat excursions, birdwatching, and visits to historic monasteries where access is permitted. Some religious sites preserve important paintings, manuscripts, and objects associated with Ethiopia’s Orthodox Christian heritage, though visiting rules and opening arrangements may vary. Time on the lake also offers views of fishing boats, lakeside villages, and changing light across the water. A guided excursion helps explain the lake’s ecological importance and cultural history while making the most of the surrounding scenery.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-lake-tana-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-lake-tana-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-lake-tana-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-lake-tana-4/1000/640"
+      "/images/hotels/kuriftu-lake-tana.jpg",
+      "/images/hotels/blue-nile-resort.jpg",
+      "/images/rooms/lakeview-balcony.jpg",
+      "/images/rooms/deluxe-king.jpg"
     ]
   },
   {
     "id": "debre-libanos",
     "name": "Debre Libanos",
     "region": "Oromia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-debre-libanos/1000/640",
+    "imageUrl": "/images/hotels/sheraton-addis.jpg",
     "experienceCount": 3,
     "categories": [
       "nature-outdoor",
@@ -337,17 +332,15 @@
     "price": 5200,
     "description": "Debre Libanos is a historic monastery set in the dramatic highlands northwest of Addis Ababa, surrounded by steep cliffs, green valleys, and expansive viewpoints. The monastery remains an important spiritual destination, and visitors can learn about its religious history while being mindful of local customs and dress expectations. Nearby scenery offers opportunities for short walks and photography, particularly where the land drops into deep gorges. The journey combines cultural interest with a taste of Ethiopia’s highland environment and can make a rewarding day trip or stop along a longer route through the region.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-debre-libanos-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-debre-libanos-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-debre-libanos-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-debre-libanos-4/1000/640"
+      "/images/hotels/sheraton-addis.jpg",
+      "/images/hotels/capital-hotel-addis.jpg"
     ]
   },
   {
     "id": "tigray-churches",
     "name": "Tigray Rock-Hewn Churches",
     "region": "Tigray",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-tigray-churches/1000/640",
+    "imageUrl": "/axum.jpg",
     "experienceCount": 1,
     "categories": [
       "cultural-heritage"
@@ -357,17 +350,16 @@
     "price": 3300,
     "description": "The rock-hewn churches of Tigray are remarkable religious sites carved into cliffs and rocky outcrops across a rugged northern landscape. Reaching some churches may involve steep paths, exposed steps, or challenging climbs, while others are more accessible with local guidance. Inside, visitors may find traditional architecture, religious art, and spaces still used for worship. These sites are part of living communities, so respectful clothing, permission, and attention to local guidance are important. Travel conditions and access can change, making current local advice essential before planning excursions. For those able to visit, the combination of landscape, craftsmanship, and spiritual history is distinctive.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-tigray-churches-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-tigray-churches-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-tigray-churches-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-tigray-churches-4/1000/640"
+      "/axum.jpg",
+      "/images/hotels/gondar-hills-resort.jpg",
+      "/images/rooms/traditional-tukul.jpg"
     ]
   },
   {
     "id": "dire-dawa",
     "name": "Dire Dawa",
     "region": "Dire Dawa",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-dire-dawa/1000/640",
+    "imageUrl": "/harar.jpg",
     "experienceCount": 1,
     "categories": [
       "cultural-heritage"
@@ -377,17 +369,16 @@
     "price": 2400,
     "description": "Dire Dawa is a lively eastern Ethiopian city with a history shaped by railway connections, trade, and cultural exchange. Its markets, streets, and varied architecture offer a different urban atmosphere from Addis Ababa, while cafés and local eateries provide opportunities to sample regional dishes and everyday city life. Visitors can explore historic districts, browse local goods, and learn about the communities that have contributed to the city’s identity. Dire Dawa can also be paired with a trip to nearby Harar, making it a useful stop for travelers interested in eastern Ethiopia’s history, food, and urban culture.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-dire-dawa-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-dire-dawa-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-dire-dawa-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-dire-dawa-4/1000/640"
+      "/harar.jpg",
+      "/images/hotels/radisson-blu-addis.jpg",
+      "/images/rooms/executive-suite.jpg"
     ]
   },
   {
     "id": "ziway",
     "name": "Lake Ziway",
     "region": "Oromia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-ziway/1000/640",
+    "imageUrl": "/images/hotels/ker-awud-hawassa.jpg",
     "experienceCount": 4,
     "categories": [
       "wildlife-safari",
@@ -399,17 +390,16 @@
     "price": 3800,
     "description": "Lake Ziway lies in Ethiopia’s Rift Valley and is known for its open water, lakeside scenery, and birdlife. The surrounding area includes farms, small settlements, and fishing communities, giving visitors a glimpse of the region’s relationship with the lake. Depending on conditions, activities may include birdwatching, a boat trip with a local operator, or a relaxed meal overlooking the water. The lake is a good option for travelers seeking a quieter nature stop between larger destinations. Visitors should follow local guidance around wildlife and water access and help protect the lake’s fragile ecosystem by avoiding litter and disturbing nesting birds.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-ziway-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-ziway-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-ziway-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-ziway-4/1000/640"
+      "/images/hotels/ker-awud-hawassa.jpg",
+      "/images/hotels/haile-resort-hawassa.jpg",
+      "/images/rooms/lakeview-balcony.jpg"
     ]
   },
   {
     "id": "nechisar",
     "name": "Nechisar National Park",
     "region": "South Ethiopia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-nechisar/1000/640",
+    "imageUrl": "/images/hotels/haile-resort-arba-minch.jpg",
     "experienceCount": 1,
     "categories": [
       "wildlife-safari"
@@ -419,17 +409,16 @@
     "price": 3100,
     "description": "Nechisar National Park protects a varied landscape of grasslands, woodland, and wildlife habitat near the lakes of southern Ethiopia. The park offers a chance to learn about the region’s ecology and enjoy wide views across open country, with sightings depending on season, route, and current conditions. Guided visits can help identify local plants and animals and explain the relationship between the park and nearby communities. The surrounding area is known for its striking contrast between water, plains, and hills. Travelers should confirm access and available guiding arrangements in advance, as services and road conditions can vary.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-nechisar-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-nechisar-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-nechisar-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-nechisar-4/1000/640"
+      "/images/hotels/haile-resort-arba-minch.jpg",
+      "/images/hotels/paradise-lodge-arba-minch.jpg",
+      "/images/rooms/traditional-tukul.jpg"
     ]
   },
   {
     "id": "yirgacheffe",
     "name": "Yirgacheffe",
     "region": "Sidama",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-yirgacheffe/1000/640",
+    "imageUrl": "/images/hotels/haile-resort-hawassa.jpg",
     "experienceCount": 3,
     "categories": [
       "community-volunteering",
@@ -441,17 +430,16 @@
     "price": 3400,
     "description": "Yirgacheffe is internationally associated with distinctive Ethiopian coffee and the smallholder farms that cultivate it. A visit can introduce travelers to coffee-growing landscapes, traditional processing methods, local markets, and the ceremony through which coffee is roasted, brewed, and shared. Depending on the season and arrangements, a guided experience may include learning how cherries are harvested and processed, and how local conditions influence flavor. The surrounding green highlands provide a scenic backdrop for rural walks and conversations with coffee producers. Responsible visits should be arranged with local hosts and should respect farm work and community routines.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-yirgacheffe-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-yirgacheffe-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-yirgacheffe-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-yirgacheffe-4/1000/640"
+      "/images/hotels/haile-resort-hawassa.jpg",
+      "/images/hotels/south-star-hawassa.jpg",
+      "/images/rooms/lakeview-balcony.jpg"
     ]
   },
   {
     "id": "jimma",
     "name": "Jimma",
     "region": "Oromia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-jimma/1000/640",
+    "imageUrl": "/images/hotels/capital-hotel-addis.jpg",
     "experienceCount": 3,
     "categories": [
       "food-drink",
@@ -463,17 +451,15 @@
     "price": 2900,
     "description": "Jimma is a major town in western Ethiopia with strong connections to coffee production, regional trade, and the history of the former Kingdom of Jimma. Visitors can explore local markets, sample regional dishes, and learn about the role coffee plays in the area’s economy and daily life. The surrounding countryside is green in many seasons and includes farms and rural settlements. Jimma is a useful base for travelers interested in western Ethiopia beyond the main tourist routes, offering a chance to experience a busy regional center and arrange nearby cultural or nature excursions with local guides.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-jimma-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-jimma-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-jimma-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-jimma-4/1000/640"
+      "/images/hotels/capital-hotel-addis.jpg",
+      "/images/hotels/haile-grand-addis.jpg"
     ]
   },
   {
     "id": "lake-langano",
     "name": "Lake Langano",
     "region": "Oromia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-lake-langano/1000/640",
+    "imageUrl": "/images/hotels/lewi-resort-hawassa.jpg",
     "experienceCount": 2,
     "categories": [
       "wellness-relaxation",
@@ -484,17 +470,16 @@
     "price": 2500,
     "description": "Lake Langano is a popular Rift Valley escape known for its warm-toned shoreline, open views, and relaxed atmosphere. Visitors often come to unwind by the water, enjoy a lakeside stay, watch birds, or spend time outdoors after traveling through Ethiopia’s highlands. Conditions and available activities vary by location and season, so it is worth checking with accommodation providers before planning swimming or water sports. The lake’s scenery is especially appealing at sunrise and sunset, when the surrounding hills and water take on soft colors. A visit can be as active or restful as you prefer, with time for short walks, photography, and local meals.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-lake-langano-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-lake-langano-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-lake-langano-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-lake-langano-4/1000/640"
+      "/images/hotels/lewi-resort-hawassa.jpg",
+      "/images/hotels/haile-resort-hawassa.jpg",
+      "/images/rooms/lakeview-balcony.jpg"
     ]
   },
   {
     "id": "mekele",
     "name": "Mekelle",
     "region": "Tigray",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-mekele/1000/640",
+    "imageUrl": "/axum.jpg",
     "experienceCount": 1,
     "categories": [
       "cultural-heritage"
@@ -504,17 +489,16 @@
     "price": 4700,
     "description": "Mekelle is a highland city in northern Ethiopia and an important center for exploring the history, landscapes, and cultural traditions of Tigray. Within the city, visitors can discover markets, local restaurants, and sites connected to the region’s history. Trips farther afield may lead toward distinctive rock-hewn churches, mountain scenery, and archaeological landmarks, depending on current access and safety conditions. Mekelle’s altitude gives it a cooler climate than many lowland destinations, and the surrounding terrain offers dramatic views. Travelers should check reliable, current local advice before arranging excursions in the wider region.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-mekele-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-mekele-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-mekele-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-mekele-4/1000/640"
+      "/axum.jpg",
+      "/images/hotels/capital-hotel-addis.jpg",
+      "/images/rooms/executive-suite.jpg"
     ]
   },
   {
     "id": "adama",
     "name": "Adama",
     "region": "Oromia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-adama/1000/640",
+    "imageUrl": "/images/hotels/kuriftu-bishoftu.jpg",
     "experienceCount": 2,
     "categories": [
       "food-drink",
@@ -525,17 +509,15 @@
     "price": 3000,
     "description": "Adama is a busy city in the Rift Valley corridor east of Addis Ababa, known for its active streets, restaurants, and role as a regional transport and commercial hub. Visitors can explore local markets, try Ethiopian dishes, and use the city as a base for nearby countryside excursions. The surrounding area includes open landscapes and hot-spring destinations, although access and facilities should be checked locally. Adama offers a useful glimpse of contemporary urban life outside the capital and can fit into a road trip through central Ethiopia. Its location makes it convenient for travelers seeking a short stop with easy access to regional routes.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-adama-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-adama-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-adama-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-adama-4/1000/640"
+      "/images/hotels/kuriftu-bishoftu.jpg",
+      "/images/hotels/babogaya-viewpoint-lodge.jpg"
     ]
   },
   {
     "id": "gambella",
     "name": "Gambella",
     "region": "Gambella",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-gambella/1000/640",
+    "imageUrl": "/images/hotels/avanti-blue-nile.jpg",
     "experienceCount": 3,
     "categories": [
       "wildlife-safari",
@@ -547,17 +529,15 @@
     "price": 3200,
     "description": "Gambella lies in Ethiopia’s western lowlands, where rivers, wetlands, seasonally flooded areas, and grasslands support diverse birdlife and wildlife. The region feels very different from the country’s highland destinations, with warmer conditions and broad, open landscapes. Visitors can learn about local livelihoods and the area’s ecological importance through responsible, locally guided experiences. Wildlife viewing depends on season, access, and local conditions, so it is best to plan with knowledgeable operators rather than expect guaranteed sightings. Gambella is especially interesting for travelers seeking less-visited landscapes, nature experiences, and a broader understanding of Ethiopia’s regional diversity.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-gambella-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-gambella-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-gambella-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-gambella-4/1000/640"
+      "/images/hotels/avanti-blue-nile.jpg",
+      "/images/rooms/lakeview-balcony.jpg"
     ]
   },
   {
     "id": "blue-nile-falls",
     "name": "Blue Nile Falls",
     "region": "Amhara",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-blue-nile-falls/1000/640",
+    "imageUrl": "/images/hotels/avanti-blue-nile.jpg",
     "experienceCount": 6,
     "categories": [
       "nature-outdoor",
@@ -569,17 +549,16 @@
     "price": 4800,
     "description": "The Blue Nile Falls, known locally as Tis Abay, are among Ethiopia’s best-known natural sights. The river drops through a rocky gorge amid green countryside, and walking routes around the area offer changing viewpoints and a chance to experience the surrounding rural landscape. The volume of water varies with season and water management, so the falls may look very different at different times of year. A local guide can help with route choices, river crossings, and explanations of the area. Visitors should wear sturdy shoes, allow time for the walk, and take care on uneven or slippery paths.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-blue-nile-falls-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-blue-nile-falls-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-blue-nile-falls-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-blue-nile-falls-4/1000/640"
+      "/images/hotels/avanti-blue-nile.jpg",
+      "/images/hotels/kuriftu-lake-tana.jpg",
+      "/images/rooms/lakeview-balcony.jpg"
     ]
   },
   {
     "id": "wenchi-crater-lake",
     "name": "Wenchi Crater Lake",
     "region": "Oromia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-wenchi-crater-lake/1000/640",
+    "imageUrl": "/images/hotels/asham-africa-resort.jpg",
     "experienceCount": 4,
     "categories": [
       "nature-outdoor",
@@ -591,17 +570,16 @@
     "price": 3900,
     "description": "Wenchi Crater Lake sits within a volcanic landscape of green hills, forested slopes, and rural farmland west of Addis Ababa. The area is suited to scenic walks, guided horseback rides where available, and viewpoints overlooking the lake’s calm water. Local communities help maintain the routes and can offer insight into farming, village life, and the landscape’s history. Depending on the chosen route, visitors may descend toward the lake or enjoy the scenery from higher ground. Good walking shoes and a little extra time are worthwhile, as paths can be steep and conditions change with the weather.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-wenchi-crater-lake-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-wenchi-crater-lake-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-wenchi-crater-lake-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-wenchi-crater-lake-4/1000/640"
+      "/images/hotels/asham-africa-resort.jpg",
+      "/images/hotels/kuriftu-bishoftu.jpg",
+      "/images/rooms/lakeview-balcony.jpg"
     ]
   },
   {
     "id": "sof-omar-caves",
     "name": "Sof Omar Caves",
     "region": "Oromia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-sof-omar-caves/1000/640",
+    "imageUrl": "/simen.jpg",
     "experienceCount": 3,
     "categories": [
       "adventure",
@@ -613,17 +591,15 @@
     "price": 5200,
     "description": "Sof Omar Caves form an extensive limestone cave system shaped by water over long periods. Inside, visitors may encounter large chambers, sculpted rock formations, and sections where a river passes through the cave network. The setting combines geological interest with local history and cultural significance. Exploring the caves is best done with a local guide who knows the route and current conditions; lighting, footing, and water levels may affect which sections are accessible. Travelers should wear suitable footwear, follow safety instructions, and avoid touching delicate formations or leaving waste behind.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-sof-omar-caves-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-sof-omar-caves-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-sof-omar-caves-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-sof-omar-caves-4/1000/640"
+      "/simen.jpg",
+      "/images/hotels/simien-mountain-lodge.jpg"
     ]
   },
   {
     "id": "erta-ale",
     "name": "Erta Ale",
     "region": "Afar",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-erta-ale/1000/640",
+    "imageUrl": "/danakil.jpg",
     "experienceCount": 2,
     "categories": [
       "adventure",
@@ -634,17 +610,16 @@
     "price": 12500,
     "description": "Erta Ale is a remote volcanic destination in the Afar region, known for its broad volcanic terrain and the possibility of viewing active volcanic features when conditions and access permit. Reaching the area can involve long drives, demanding conditions, and carefully coordinated local support. Heat, limited facilities, and changes in volcanic activity mean that planning with experienced operators and checking current safety advice are essential. The surrounding desert landscapes are stark and memorable, with wide horizons and a strong sense of remoteness. This is an adventure for well-prepared travelers rather than a casual day trip.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-erta-ale-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-erta-ale-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-erta-ale-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-erta-ale-4/1000/640"
+      "/danakil.jpg",
+      "/images/hotels/sheraton-addis.jpg",
+      "/images/rooms/deluxe-king.jpg"
     ]
   },
   {
     "id": "tiya",
     "name": "Tiya",
     "region": "Central Ethiopia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-tiya/1000/640",
+    "imageUrl": "/lalibela.jpg",
     "experienceCount": 2,
     "categories": [
       "cultural-heritage",
@@ -655,17 +630,15 @@
     "price": 2800,
     "description": "Tiya is an important archaeological site recognized for its collection of carved standing stones, some bearing distinctive engraved symbols. The site offers a window into the region’s historic traditions and the ways communities marked places and remembered the past. A guided visit can help explain what is known about the stones while distinguishing established evidence from unanswered historical questions. The grounds are relatively compact, making Tiya suitable for a cultural stop on a journey through central Ethiopia. Visitors should respect the archaeological setting, avoid climbing on the stones, and follow site guidance to help preserve the monument for future generations.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-tiya-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-tiya-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-tiya-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-tiya-4/1000/640"
+      "/lalibela.jpg",
+      "/images/hotels/sheraton-addis.jpg"
     ]
   },
   {
     "id": "guassa",
     "name": "Guassa Community Conservation Area",
     "region": "Amhara",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-guassa/1000/640",
+    "imageUrl": "/simen.jpg",
     "experienceCount": 3,
     "categories": [
       "nature-outdoor",
@@ -677,17 +650,15 @@
     "price": 6800,
     "description": "Guassa Community Conservation Area protects highland grasslands and rugged scenery managed with strong community involvement. The open plateau and surrounding slopes support distinctive high-altitude plants and wildlife, while walking routes offer expansive views and a sense of quiet remoteness. Local guides can explain conservation practices, seasonal conditions, and the relationship between communities and the land. Weather can change quickly at altitude, and services may be limited, so visitors should arrange logistics in advance and bring suitable layers, food, and footwear. Guassa is a rewarding choice for travelers who value hiking, nature, and community-based conservation.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-guassa-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-guassa-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-guassa-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-guassa-4/1000/640"
+      "/simen.jpg",
+      "/images/hotels/limalimo-lodge.jpg"
     ]
   },
   {
     "id": "babile-elephant-sanctuary",
     "name": "Babile Elephant Sanctuary",
     "region": "Oromia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-babile-elephant-sanctuary/1000/640",
+    "imageUrl": "/harar.jpg",
     "experienceCount": 2,
     "categories": [
       "wildlife-safari",
@@ -698,17 +669,15 @@
     "price": 7500,
     "description": "Babile Elephant Sanctuary protects habitat in eastern Ethiopia’s dry landscapes, where rocky hills, open woodland, and seasonal water sources shape the environment. The sanctuary is associated with elephant conservation, though sightings are not guaranteed and depend on movement, season, and access. A responsible visit should be arranged with local authorities or experienced guides who understand current conditions and appropriate viewing distances. The wider landscape offers a chance to learn about dryland ecology and conservation challenges. Visitors should avoid disturbing wildlife, follow guide instructions, and recognize that the sanctuary’s value extends beyond any single animal encounter.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-babile-elephant-sanctuary-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-babile-elephant-sanctuary-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-babile-elephant-sanctuary-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-babile-elephant-sanctuary-4/1000/640"
+      "/harar.jpg",
+      "/images/hotels/gondar-hills-resort.jpg"
     ]
   },
   {
     "id": "lake-abijatta-shalla",
     "name": "Abijatta-Shalla Lakes",
     "region": "Oromia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-lake-abijatta-shalla/1000/640",
+    "imageUrl": "/images/hotels/south-star-hawassa.jpg",
     "experienceCount": 3,
     "categories": [
       "wildlife-safari",
@@ -719,17 +688,16 @@
     "price": 4300,
     "description": "Abijatta-Shalla Lakes National Park brings together two contrasting Rift Valley lakes and surrounding landscapes. The area is known for open horizons, volcanic features, and birdlife that changes with water levels and the season. Visitors can explore selected viewpoints, observe birds from a respectful distance, and learn about the lakes’ ecological importance. Conditions around the shores can be dry, dusty, or uneven, so sun protection, water, and suitable footwear are helpful. Because the ecosystem is sensitive to changes in water use and human activity, visitors should follow local guidance and leave the landscape undisturbed.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-lake-abijatta-shalla-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-lake-abijatta-shalla-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-lake-abijatta-shalla-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-lake-abijatta-shalla-4/1000/640"
+      "/images/hotels/south-star-hawassa.jpg",
+      "/images/hotels/lewi-resort-hawassa.jpg",
+      "/images/rooms/lakeview-balcony.jpg"
     ]
   },
   {
     "id": "chebera-churchura",
     "name": "Chebera Churchura National Park",
     "region": "Southwest Ethiopia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-chebera-churchura/1000/640",
+    "imageUrl": "/images/hotels/haile-resort-arba-minch.jpg",
     "experienceCount": 2,
     "categories": [
       "wildlife-safari",
@@ -741,17 +709,15 @@
     "price": 8900,
     "description": "Chebera Churchura National Park in southwest Ethiopia contains a mix of forest, grassland, rivers, and other habitats that support varied wildlife. Its relatively remote setting makes planning important: travel times can be long, facilities may be limited, and wildlife viewing depends on season and local conditions. Guided drives and walks can introduce visitors to the park’s habitats, conservation work, and natural history. Travelers who enjoy quiet, less-developed nature destinations may appreciate the sense of wilderness and the diversity of scenery. Confirm current access, accommodation, and guide arrangements before traveling, and follow park rules to minimize disturbance to wildlife.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-chebera-churchura-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-chebera-churchura-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-chebera-churchura-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-chebera-churchura-4/1000/640"
+      "/images/hotels/haile-resort-arba-minch.jpg",
+      "/images/rooms/traditional-tukul.jpg"
     ]
   },
   {
     "id": "melka-kunture",
     "name": "Melka Kunture",
     "region": "Oromia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-melka-kunture/1000/640",
+    "imageUrl": "/lalibela.jpg",
     "experienceCount": 2,
     "categories": [
       "cultural-heritage",
@@ -762,17 +728,15 @@
     "price": 3000,
     "description": "Melka Kunture is an archaeological area in the upper Awash region where excavations have revealed evidence of early human activity and stone-tool making over a long span of prehistory. Museum displays and site visits help place these discoveries in context and explain how researchers study ancient landscapes, technology, and everyday life. The area makes a valuable cultural and educational stop for visitors interested in archaeology rather than only monumental architecture. Allow time to explore the exhibits and surrounding setting, and follow site instructions to protect fragile archaeological remains.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-melka-kunture-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-melka-kunture-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-melka-kunture-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-melka-kunture-4/1000/640"
+      "/lalibela.jpg",
+      "/images/hotels/hyatt-regency-addis.jpg"
     ]
   },
   {
     "id": "bishoftu",
     "name": "Bishoftu",
     "region": "Oromia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-bishoftu/1000/640",
+    "imageUrl": "/images/hotels/kuriftu-bishoftu.jpg",
     "experienceCount": 3,
     "categories": [
       "nature-outdoor",
@@ -783,17 +747,17 @@
     "price": 3200,
     "description": "Bishoftu is known for its chain of volcanic crater lakes, rolling green surroundings, and easy access from Addis Ababa. Visitors come for lake views, resort stays, birdwatching, and relaxed outdoor time, while local restaurants and cafés make it a convenient weekend escape. Each lake has its own character, and the best way to experience the area may be a combination of viewpoints, a lakeside meal, and a short walk. Activities and water access vary by property and season, so confirm arrangements before swimming or boating. Bishoftu is a good fit for travelers looking for nature and comfort without a long journey.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-bishoftu-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-bishoftu-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-bishoftu-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-bishoftu-4/1000/640"
+      "/images/hotels/kuriftu-bishoftu.jpg",
+      "/images/hotels/asham-africa-resort.jpg",
+      "/images/hotels/babogaya-viewpoint-lodge.jpg",
+      "/images/rooms/lakeview-balcony.jpg"
     ]
   },
   {
     "id": "debre-birhan",
     "name": "Debre Birhan",
     "region": "Amhara",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-debre-birhan/1000/640",
+    "imageUrl": "/images/hotels/elilly-international.jpg",
     "experienceCount": 2,
     "categories": [
       "nature-outdoor",
@@ -804,17 +768,15 @@
     "price": 2800,
     "description": "Debre Birhan is a highland town known for its cool climate, broad surrounding landscapes, and role as a regional center in central Ethiopia. The journey offers views of open plateaus and rolling countryside, with opportunities to explore local markets and sample everyday regional food. Visitors interested in Ethiopian history may also learn about the town’s connections to past rulers and the development of the area. It is less about a single major attraction and more about experiencing the highland environment and local life at a comfortable pace. Warm layers are useful because temperatures can be cooler than in the lowlands.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-debre-birhan-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-debre-birhan-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-debre-birhan-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-debre-birhan-4/1000/640"
+      "/images/hotels/elilly-international.jpg",
+      "/images/hotels/hyatt-regency-addis.jpg"
     ]
   },
   {
     "id": "dallol",
     "name": "Dallol",
     "region": "Afar",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-dallol/1000/640",
+    "imageUrl": "/danakil.jpg",
     "experienceCount": 2,
     "categories": [
       "nature-outdoor",
@@ -825,17 +787,16 @@
     "price": 7800,
     "description": "Dallol lies in the Afar Depression, a striking desert environment shaped by salt deposits, geothermal activity, and mineral-rich formations. The landscape can display vivid yellow, green, orange, and white tones, creating unusual patterns across the ground. Conditions are extremely hot and the terrain is fragile, so visits require careful coordination with experienced local operators, suitable transport, and attention to current safety advice. Travelers should not wander away from guides or touch unfamiliar mineral pools. For those who can visit safely, Dallol offers an exceptional look at active geological processes and one of Ethiopia’s most visually distinctive landscapes.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-dallol-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-dallol-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-dallol-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-dallol-4/1000/640"
+      "/danakil.jpg",
+      "/images/hotels/ethiopian-skylight.jpg",
+      "/images/rooms/presidential-villa.jpg"
     ]
   },
   {
     "id": "semien",
     "name": "Semera",
     "region": "Afar",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-semera/1000/640",
+    "imageUrl": "/simen.jpg",
     "experienceCount": 1,
     "categories": [
       "adventure",
@@ -846,17 +807,17 @@
     "price": 4000,
     "description": "Semera is the capital of the Afar region and a practical gateway for journeys into Ethiopia’s northeastern lowlands. The surrounding environment is shaped by arid plains, volcanic geology, and the distinctive cultures of the Afar people. Visitors may use the city as a staging point for organized trips to regional landscapes and geological attractions, depending on current access and safety conditions. Facilities and services can be limited outside main settlements, and the climate can be very hot, so advance planning, water, and reliable local guidance are important. Semera is most useful as part of a carefully planned regional itinerary.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-semien-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-semien-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-semien-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-semien-4/1000/640"
+      "/simen.jpg",
+      "/images/hotels/limalimo-lodge.jpg",
+      "/images/hotels/simien-mountain-lodge.jpg",
+      "/images/rooms/deluxe-king.jpg"
     ]
   },
   {
     "id": "jinka",
     "name": "Jinka",
     "region": "South Ethiopia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-jinka/1000/640",
+    "imageUrl": "/images/hotels/mora-heights-arba-minch.jpg",
     "experienceCount": 2,
     "categories": [
       "cultural-heritage",
@@ -867,17 +828,16 @@
     "price": 4500,
     "description": "Jinka is a southern Ethiopian town surrounded by hills and rural landscapes and often used as a base for exploring the wider Omo region. Visitors can browse local markets, learn about regional history, and arrange guided trips to nearby communities and natural areas. Cultural experiences should be organized respectfully with local hosts, with clear permission for photography and an understanding that communities are living places, not exhibits. Travel times can be long and services outside town may be limited, so a flexible itinerary is useful. Jinka offers a starting point for learning about the diversity of southern Ethiopia and its changing landscapes.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-jinka-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-jinka-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-jinka-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-jinka-4/1000/640"
+      "/images/hotels/mora-heights-arba-minch.jpg",
+      "/images/rooms/traditional-tukul.jpg",
+      "/images/hotels/paradise-lodge-arba-minch.jpg"
     ]
   },
   {
     "id": "turmi",
     "name": "Turmi",
     "region": "South Ethiopia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-turmi/1000/640",
+    "imageUrl": "/images/hotels/paradise-lodge-arba-minch.jpg",
     "experienceCount": 2,
     "categories": [
       "cultural-heritage",
@@ -888,17 +848,16 @@
     "price": 4800,
     "description": "Turmi is a small town in the Lower Omo region and a common base for exploring the surrounding landscapes, markets, and cultural traditions. Visits can include locally arranged introductions to community life, regional crafts, and pastoral livelihoods, depending on availability and the wishes of local hosts. It is important to travel with respectful guides, ask before photographing people, and follow local expectations. The surrounding area includes open plains and rural settlements, and journeys between destinations may take longer than expected. Turmi is best approached as part of a thoughtful itinerary that prioritizes genuine local engagement and gives communities control over how they welcome visitors.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-turmi-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-turmi-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-turmi-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-turmi-4/1000/640"
+      "/images/hotels/paradise-lodge-arba-minch.jpg",
+      "/images/rooms/traditional-tukul.jpg",
+      "/images/rooms/deluxe-king.jpg"
     ]
   },
   {
     "id": "mago-national-park",
     "name": "Mago National Park",
     "region": "South Ethiopia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-mago-national-park/1000/640",
+    "imageUrl": "/images/hotels/haile-resort-arba-minch.jpg",
     "experienceCount": 2,
     "categories": [
       "wildlife-safari",
@@ -909,17 +868,15 @@
     "price": 7000,
     "description": "Mago National Park protects a landscape of open savanna, river corridors, and dry-country habitat in southern Ethiopia. The park’s wildlife and vegetation vary with season and location, making guided exploration the best way to understand the environment and conservation challenges. Access, roads, and facilities can be limited, so visitors should arrange transport and local support in advance and check current conditions. The surrounding region is culturally diverse, and travel should be planned with sensitivity to local communities and their needs. Mago suits adventurous travelers seeking remote landscapes and a nature-focused experience rather than a highly developed tourist infrastructure.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-mago-national-park-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-mago-national-park-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-mago-national-park-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-mago-national-park-4/1000/640"
+      "/images/hotels/haile-resort-arba-minch.jpg",
+      "/images/rooms/traditional-tukul.jpg"
     ]
   },
   {
     "id": "yabelo",
     "name": "Yabelo",
     "region": "Oromia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-yabelo/1000/640",
+    "imageUrl": "/images/hotels/haile-resort-arba-minch.jpg",
     "experienceCount": 1,
     "categories": [
       "wildlife-safari",
@@ -930,17 +887,15 @@
     "price": 5000,
     "description": "Yabelo sits in the Borana highlands of southern Oromia, where open rangelands, scattered trees, and wide skies create a distinctive dryland landscape. The area is closely connected to pastoral livelihoods and local traditions shaped by the management of livestock and scarce water. Visitors can learn about the region through knowledgeable local guides, explore scenic routes, and gain a better understanding of life in southern Ethiopia. Wildlife and birdlife may be found in suitable areas, but sightings depend on conditions. A thoughtful visit respects local land use, avoids disrupting herds, and supports community-led guiding where available.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-yabelo-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-yabelo-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-yabelo-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-yabelo-4/1000/640"
+      "/images/hotels/haile-resort-arba-minch.jpg",
+      "/images/rooms/traditional-tukul.jpg"
     ]
   },
   {
     "id": "assosa",
     "name": "Assosa",
     "region": "Benishangul-Gumuz",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-assosa/1000/640",
+    "imageUrl": "/images/hotels/jacaranda-hotel.jpg",
     "experienceCount": 1,
     "categories": [
       "nature-outdoor",
@@ -951,17 +906,15 @@
     "price": 3500,
     "description": "Assosa is the capital of the Benishangul-Gumuz region in western Ethiopia, surrounded by green countryside and a mix of agricultural and woodland landscapes. The town offers local markets, everyday regional food, and opportunities to learn about the area’s cultural diversity and livelihoods. It is not as heavily visited as Ethiopia’s main tourist centers, which can make it appealing to travelers interested in less familiar parts of the country. Roads, services, and access to rural areas should be checked before setting out. Local guidance can help visitors plan respectful excursions and better understand the region beyond the town itself.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-assosa-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-assosa-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-assosa-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-assosa-4/1000/640"
+      "/images/hotels/jacaranda-hotel.jpg",
+      "/images/rooms/deluxe-king.jpg"
     ]
   },
   {
     "id": "nekemte",
     "name": "Nekemte",
     "region": "Oromia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-nekemte/1000/640",
+    "imageUrl": "/images/hotels/blue-nile-resort.jpg",
     "experienceCount": 1,
     "categories": [
       "cultural-heritage",
@@ -972,17 +925,15 @@
     "price": 2800,
     "description": "Nekemte is a regional center in western Oromia surrounded by green highlands, farmland, and coffee-growing areas. The town’s markets and streets offer a look at everyday commerce and local food traditions, while the countryside provides a scenic backdrop for road journeys and rural visits. Travelers can use Nekemte as a base for learning about western Ethiopia’s agricultural economy and cultural life. Experiences are often more locally focused than attraction-driven, so connecting with a knowledgeable guide or host can add context. Check travel conditions and transport arrangements in advance, especially when planning trips beyond the main urban area.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-nekemte-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-nekemte-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-nekemte-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-nekemte-4/1000/640"
+      "/images/hotels/blue-nile-resort.jpg",
+      "/images/rooms/executive-suite.jpg"
     ]
   },
   {
     "id": "ambo",
     "name": "Ambo",
     "region": "Oromia",
-    "imageUrl": "https://picsum.photos/seed/htm-destination-ambo/1000/640",
+    "imageUrl": "/images/hotels/asham-africa-resort.jpg",
     "experienceCount": 2,
     "categories": [
       "nature-outdoor",
@@ -993,10 +944,8 @@
     "price": 3000,
     "description": "Ambo is a highland town west of Addis Ababa, known for its cool surroundings, regional markets, and role as a gateway to nearby countryside. Visitors can explore the town, sample local dishes, and arrange trips to scenic areas and natural attractions in the wider region. The landscape features rolling hills and agricultural land, making the drive itself part of the experience. Ambo can be included in a short escape from the capital or a longer route through central Ethiopia. As facilities and access vary outside town, it is useful to confirm local transport and guiding options before planning a full day of excursions.",
     "gallery": [
-      "https://picsum.photos/seed/htm-gallery-ambo-1/1000/640",
-      "https://picsum.photos/seed/htm-gallery-ambo-2/1000/640",
-      "https://picsum.photos/seed/htm-gallery-ambo-3/1000/640",
-      "https://picsum.photos/seed/htm-gallery-ambo-4/1000/640"
+      "/images/hotels/asham-africa-resort.jpg",
+      "/images/hotels/kuriftu-bishoftu.jpg"
     ]
   }
 ]

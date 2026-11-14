@@ -6,6 +6,7 @@ import { Geist } from "next/font/google";
 import { cn } from "@/lib/utils";
 import { SpecificFilterContextProvider } from "@/contexts/SpecificFilter";
 import { SearchContextProvider } from "@/components/Experiences/SearchContext";
+import { ToastProvider } from "@/contexts/ToastContext";
 import BottomBar from "@/components/BottomBar";
 
 const geist = Geist({subsets:['latin'],variable:'--font-sans'});
@@ -24,19 +25,21 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       
       <body className="relative min-h-full flex flex-col">
-        <SearchContextProvider>
-          <SpecificFilterContextProvider>
-            <Navbar/>
-            
-              {children}
-            
+        <ToastProvider>
+          <SearchContextProvider>
+            <SpecificFilterContextProvider>
+              <Navbar/>
+              
+                {children}
+              
 
-            
-            <BottomBar />
-            <Footer />
-            
-          </SpecificFilterContextProvider>
-        </SearchContextProvider>
+              
+              <BottomBar />
+              <Footer />
+              
+            </SpecificFilterContextProvider>
+          </SearchContextProvider>
+        </ToastProvider>
 
         
       </body>
