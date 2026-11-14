@@ -135,7 +135,11 @@ function TrackerContent() {
           <div className="relative flex-1">
             <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400" size={18} />
             <input
+              id="booking-tracker-ref-input"
+              name="reference"
               type="text"
+              autoComplete="off"
+              aria-label="Booking Reference Number"
               value={reference}
               onChange={(e) => setReference(e.target.value)}
               placeholder="Enter booking reference (e.g. BK-20261114-A1B2)"

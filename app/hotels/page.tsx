@@ -122,6 +122,9 @@ function HotelListContent() {
         <div className="flex-1 w-full flex items-center gap-3 px-4">
           <Search size={20} className="text-gray-400 shrink-0" />
           <input
+            id="hotels-search-input"
+            name="search"
+            aria-label="Search hotel name, location, or landmarks"
             type="text"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
@@ -135,6 +138,8 @@ function HotelListContent() {
         <div className="w-full md:w-64 px-4 flex items-center gap-2">
           <MapPin size={18} className="text-emerald-700 shrink-0" />
           <select
+            id="hotels-destination-select"
+            name="destination"
             value={selectedCity}
             onChange={(e) => setSelectedCity(e.target.value)}
             aria-label="Filter by destination or city"
@@ -208,9 +213,11 @@ function HotelListContent() {
                 ].map((item) => (
                   <label
                     key={item.val}
+                    htmlFor={`max_price_${item.val || 'all'}`}
                     className="flex items-center gap-2.5 cursor-pointer hover:text-emerald-800 transition"
                   >
                     <input
+                      id={`max_price_${item.val || 'all'}`}
                       type="radio"
                       name="max_price"
                       value={item.val}
@@ -238,9 +245,11 @@ function HotelListContent() {
                 ].map((item) => (
                   <label
                     key={item.val}
+                    htmlFor={`min_rating_${item.val || 'all'}`}
                     className="flex items-center gap-2.5 cursor-pointer hover:text-emerald-800 transition"
                   >
                     <input
+                      id={`min_rating_${item.val || 'all'}`}
                       type="radio"
                       name="min_rating"
                       value={item.val}

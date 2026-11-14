@@ -32,6 +32,7 @@ export default function InstantBookingModal({
   const [fetchingHotel, setFetchingHotel] = useState(false);
 
   // Form State
+  const today = new Date().toISOString().split("T")[0];
   const tomorrow = new Date(Date.now() + 86400000).toISOString().split("T")[0];
   const dayAfterTomorrow = new Date(Date.now() + 172800000).toISOString().split("T")[0];
 
@@ -199,27 +200,33 @@ export default function InstantBookingModal({
           {/* Dates */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
+              <label htmlFor="booking-modal-check-in" className="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
                 Check-in Date
               </label>
               <input
+                id="booking-modal-check-in"
+                name="check_in"
                 type="date"
                 required
                 value={checkIn}
-                min={tomorrow}
+                min={today}
+                autoComplete="off"
                 onChange={(e) => setCheckIn(e.target.value)}
                 className="w-full rounded-xl border border-gray-200 bg-gray-50 p-3 text-sm font-semibold text-gray-900 focus:bg-white focus:border-orange-500 outline-none"
               />
             </div>
             <div>
-              <label className="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
+              <label htmlFor="booking-modal-check-out" className="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
                 Check-out Date
               </label>
               <input
+                id="booking-modal-check-out"
+                name="check_out"
                 type="date"
                 required
                 value={checkOut}
                 min={checkIn}
+                autoComplete="off"
                 onChange={(e) => setCheckOut(e.target.value)}
                 className="w-full rounded-xl border border-gray-200 bg-gray-50 p-3 text-sm font-semibold text-gray-900 focus:bg-white focus:border-orange-500 outline-none"
               />
@@ -229,12 +236,15 @@ export default function InstantBookingModal({
           {/* Guest Information */}
           <div className="space-y-4">
             <div>
-              <label className="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
+              <label htmlFor="booking-modal-guest-name" className="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
                 Full Guest Name *
               </label>
               <input
+                id="booking-modal-guest-name"
+                name="guest_name"
                 type="text"
                 required
+                autoComplete="name"
                 placeholder="e.g. Abebe Bekele"
                 value={guestName}
                 onChange={(e) => setGuestName(e.target.value)}
@@ -244,12 +254,15 @@ export default function InstantBookingModal({
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
+                <label htmlFor="booking-modal-guest-email" className="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
                   Email Address *
                 </label>
                 <input
+                  id="booking-modal-guest-email"
+                  name="guest_email"
                   type="email"
                   required
+                  autoComplete="email"
                   placeholder="name@example.com"
                   value={guestEmail}
                   onChange={(e) => setGuestEmail(e.target.value)}
@@ -257,11 +270,14 @@ export default function InstantBookingModal({
                 />
               </div>
               <div>
-                <label className="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
+                <label htmlFor="booking-modal-guest-phone" className="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
                   Phone (Telebirr / CBE)
                 </label>
                 <input
+                  id="booking-modal-guest-phone"
+                  name="guest_phone"
                   type="tel"
+                  autoComplete="tel"
                   placeholder="0911223344"
                   value={guestPhone}
                   onChange={(e) => setGuestPhone(e.target.value)}

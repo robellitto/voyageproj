@@ -107,7 +107,11 @@ export function SearchBar2({className}:{className?: string | null}){
         <div ref={containerRef} className="flex-2 relative">
             <div className={`${className} text-text-main flex items-center gap-2 shadow-outline p-3 sm:rounded-xl `}>
                 <MapPinIcon className="w-3.5 h-auto shrink-0"/>
-                <input className={`outline-0 border-0 placeholder-text-main placeholder:font-light text-sm flex-1 
+                <input 
+                        id="experience-search-where-to"
+                        name="destination"
+                        aria-label="Search experiences destination"
+                        className={`outline-0 border-0 placeholder-text-main placeholder:font-light text-sm flex-1 
                                         w-full`} 
                         onFocus={()=>setOpen(true)}
                         onChange={(e)=>{setSearch(e.target.value); 
@@ -115,7 +119,6 @@ export function SearchBar2({className}:{className?: string | null}){
                                         setSelectedPlace("")
                                     }}
                         value={search}
-                        
                         type="text" 
                         placeholder="Where to?" 
                     />
