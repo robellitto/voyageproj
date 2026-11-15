@@ -41,9 +41,9 @@ const bottomBarLinks = [
 export default function BottomBar(){
     const pathName = usePathname()
     return (
-        <div className="lg:hidden fixed bottom-0 right-0 left-0 bg-gray-100 p-3 grid grid-cols-5 ">
+        <div className="lg:hidden fixed bottom-0 right-0 left-0 bg-gray-100 p-3 grid grid-cols-5 z-1000">
             {bottomBarLinks.map(bottomBarItem =>{
-                const is_active = pathName === bottomBarItem.href
+                const is_active = bottomBarItem.href === "/" ? pathName === "/" : pathName?.startsWith(bottomBarItem.href);
                 const Icon = bottomBarItem.icon
 
                 return (
