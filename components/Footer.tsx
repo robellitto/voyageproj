@@ -46,7 +46,7 @@ export default function Footer() {
               autoComplete="email"
               aria-label="Email address for heritage newsletter"
               placeholder="Enter your email address..."
-              className="h-12 w-full rounded-full border border-white/20 bg-white/10 px-5 text-sm text-white placeholder:text-gray-400 outline-none backdrop-blur-sm focus:border-orange-400 focus:bg-white/15"
+              className="h-12 w-full rounded-full border border-white/20 bg-white/10 px-5 text-sm text-white placeholder:text-gray-400 outline-none backdrop-blur-sm focus:border-orange-400 focus:bg-white/15 z-0"
             />
             <button
               type="submit"

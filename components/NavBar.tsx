@@ -66,7 +66,7 @@ export default function Navbar() {
   }
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-white/95 shadow-sm backdrop-blur-md border-b border-gray-100">
+    <header className="sticky top-0 z-1000 w-full bg-white/95 shadow-sm backdrop-blur-md border-b border-gray-100">
       <nav className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <div className="flex items-center gap-8">
           <div className="flex gap-2 items-center">
