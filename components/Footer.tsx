@@ -1,6 +1,7 @@
 'use client';
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import {
   Compass,
   CreditCard,
@@ -15,8 +16,9 @@ import {
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
+  const pathName = usePathname();
 
-  return (
+  return pathName.includes("hotello") ? null : (
     <footer className="border-t border-gray-200 bg-[#0c2425] text-white">
       {/* Newsletter & Local Impact Banner */}
       <div className="border-b border-white/10 bg-gradient-to-r from-[#0d2a2b] via-[#12393a] to-[#0d2a2b] px-4 py-12 sm:px-6 lg:px-8">
@@ -245,6 +247,6 @@ export default function Footer() {
           </div>
         </div>
       </div>
-    </footer>
-  );
+    </footer>)
+
 }

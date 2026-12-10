@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "@/components/NavBar";
@@ -9,6 +10,7 @@ import { SearchContextProvider } from "@/components/Experiences/SearchContext";
 import { ToastProvider } from "@/contexts/ToastContext";
 import BottomBar from "@/components/BottomBar";
 
+
 const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
 export const metadata: Metadata = {
@@ -17,6 +19,7 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
+
   return (
     <html
       lang="en"

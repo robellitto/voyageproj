@@ -1,6 +1,5 @@
-import HotelloDashboard from "@/components/HotelloDashboard";
+import HotelloApp from '@/components/Hotello/HotelloApp';
 
-
-export default function HomePage() {
-  return <HotelloDashboard />
+export default function HotelloPage() {
+  return <HotelloApp />;
 }
